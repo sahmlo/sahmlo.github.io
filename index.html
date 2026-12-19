@@ -2,691 +2,376 @@
 <html lang="pt-BR">
 
 <head>
-    <!-- ==================== CONFIGURAÇÕES ==================== -->
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <meta name="description"
-        content="Portfólio de Sara Melo, estudante de Ciência e Tecnologia e Desenvolvimento de Sistemas.">
-
-    <meta name="author" content="Sara Melo S. de Jesus">
-
-    <title>Sara Melo | Desenvolvimento Web</title>
-
-    <link rel="stylesheet" href="css/styles.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#171020">
+  <title>sahmlo | Dev Web</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=DM+Mono:wght@400;500&family=Nunito:wght@400;600;700;800;900&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
 </head>
 
 <body>
-
-    <!-- ==================== NAVEGAÇÃO ==================== -->
-    <header class="header">
-        <nav class="nav container">
-
-            <a href="#home" class="logo">&lt;SaraMelo/&gt;</a>
-
-            <div class="nav-actions">
-
-                <!-- Botão de tema -->
-                <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Ativar modo claro"
-                    title="Modo claro">
-                    <span id="theme-icon">☀️</span>
-                </button>
-
-                <!-- Menu mobile -->
-                <button class="nav-toggle" id="nav-toggle" aria-label="Abrir menu" aria-expanded="false">
-                    <span></span>
-                    <span></span>
-                    <span></span>
-                </button>
-
-            </div>
-
-            <!-- Links de navegação -->
-            <ul class="nav-menu" id="nav-menu">
-                <li><a href="#home">Início</a></li>
-                <li><a href="#about">Sobre</a></li>
-                <li><a href="#skills">Habilidades</a></li>
-                <li><a href="#projects">Projetos</a></li>
-                <li><a href="#education">Formação</a></li>
-                <li><a href="#experience">Experiência</a></li>
-                <li><a href="#contact">Contato</a></li>
-            </ul>
-
-        </nav>
-    </header>
-
-    <main>
-
-        <!-- ==================== APRESENTAÇÃO ==================== -->
-        <section id="home" class="hero">
-            <div class="container hero-grid">
-
-                <!-- Texto de apresentação -->
-                <div class="hero-text reveal">
-
-                    <span class="eyebrow">
-                        Olá, eu sou a Sara
-                    </span>
-
-                    <h1>
-                        Graduanda em <span>Ciência e Tecnologia</span>
-                        com foco em Desenvolvimento Web.
-                    </h1>
-
-                    <p>
-                        Estou finalizando minha formação técnica em Desenvolvimento
-                        de Sistemas no SENAI e cursando o Bacharelado Interdisciplinar
-                        em Ciência e Tecnologia na UFBA. Gosto de transformar ideias
-                        em interfaces e soluções digitais.
-                    </p>
-
-                    <!-- Botões principais -->
-                    <div class="hero-actions">
-                        <a href="#projects" class="button primary">
-                            Ver projetos
-                        </a>
-
-                        <a href="#contact" class="button secondary">
-                            Vamos conversar
-                        </a>
-                    </div>
-
-                    <!-- Redes profissionais -->
-                    <div class="hero-links">
-                        <a href="https://github.com/sahmlo" target="_blank" rel="noopener noreferrer">
-                            GitHub ↗
-                        </a>
-
-                        <a href="https://www.linkedin.com/in/sara-melo-s-de-jesus-b47b97367/" target="_blank"
-                            rel="noopener noreferrer">
-                            LinkedIn ↗
-                        </a>
-                    </div>
-
-                </div>
-
-
-                <!-- Card com apresentação em código -->
-                <div class="hero-card reveal">
-
-                    <div class="window-top">
-                        <span></span>
-                        <span></span>
-                        <span></span>
-
-                        <small>sobre-mim.js</small>
-                    </div>
-
-                    <pre><code><span class="code-keyword">const</span> sara = {
-  <span class="code-property">nome</span>: <span class="code-string">"Sara Melo"</span>,
-  <span class="code-property">foco</span>: <span class="code-string">"Desenvolvimento Web"</span>,
-  <span class="code-property">estudando</span>: [
-    <span class="code-string">"JavaScript"</span>,
-    <span class="code-string">"React"</span>,
-    <span class="code-string">"Python"</span>
-  ],
-  <span class="code-property">status</span>: <span class="code-string">"Construindo meu próximo projeto"</span>
-};</code></pre>
-
-                </div>
-
-            </div>
-        </section>
-
-
-        <!-- ==================== SOBRE ==================== -->
-        <section id="about" class="section">
-            <div class="container">
-
-                <!-- Cabeçalho da seção -->
-                <div class="section-heading reveal">
-                    <span class="section-label">01 — Sobre</span>
-
-                    <h2>Um pouco sobre mim</h2>
-                </div>
-
-
-                <!-- Conteúdo sobre mim -->
-                <div class="about-grid">
-
-                    <div class="about-text reveal">
-
-                        <p>
-                            Sou estudante de Ciência e Tecnologia na Universidade
-                            Federal da Bahia e estou no último módulo do Técnico em
-                            Desenvolvimento de Sistemas no SENAI. Minha trajetória
-                            une formação técnica, universidade e projetos desenvolvidos
-                            durante minha formação.
-                        </p>
-
-                        <p>
-                            Tenho interesse principalmente em Desenvolvimento Web
-                            e venho aprofundando meus conhecimentos em JavaScript,
-                            React e Python. Também tenho experiência com HTML, CSS,
-                            Node.js, MySQL, Git e GitHub.
-                        </p>
-
-                        <p>
-                            Gosto de aprender colocando a mão na massa e de criar
-                            soluções que tenham utilidade para pessoas e organizações.
-                            Meu objetivo é continuar evoluindo tecnicamente e construir
-                            experiência profissional na área de tecnologia.
-                        </p>
-
-                    </div>
-
-
-                    <!-- Card de perfil -->
-                    <aside class="profile-card reveal">
-
-                        <div class="profile-image">
-                            <img src="image/sahmlo.png" alt="Sara Melo">
-                        </div>
-
-                        <h3>Sara Melo</h3>
-
-                        <p>
-                            Desenvolvimento Web · Ciência e Tecnologia
-                        </p>
-
-                        <!-- Tags do perfil -->
-                        <div class="profile-tags">
-                            <span>UFBA</span>
-                            <span>SENAI</span>
-                            <span>Web</span>
-                        </div>
-
-                    </aside>
-
-                </div>
-
-            </div>
-        </section>
-
-
-        <!-- ==================== HABILIDADES ==================== -->
-        <section id="skills" class="section section-alt">
-            <div class="container">
-
-                <!-- Cabeçalho da seção -->
-                <div class="section-heading reveal">
-
-                    <span class="section-label">
-                        02 — Habilidades
-                    </span>
-
-                    <h2>
-                        Tecnologias que fazem parte da minha jornada
-                    </h2>
-
-                    <p>
-                        Uma seleção do que já estudei e utilizei em projetos
-                        acadêmicos e práticos.
-                    </p>
-
-                </div>
-
-
-                <!-- Lista de habilidades -->
-                <div class="skills-grid">
-
-                    <!-- Desenvolvimento Web -->
-                    <article class="skill-card reveal">
-
-                        <span class="skill-number">01</span>
-
-                        <h3>Desenvolvimento Front-End</h3>
-
-                        <div class="tag-list">
-                            <span>JavaScript</span>
-                            <span>React</span>
-                            <span>HTML</span>
-                            <span>CSS</span>
-                        </div>
-
-                    </article>
-
-
-                    <!-- Programação -->
-                    <article class="skill-card reveal">
-
-                        <span class="skill-number">02</span>
-
-                        <h3>Desenvolvimento Back-End</h3>
-
-                        <div class="tag-list">
-                            <span>Python</span>
-                            <span>JavaScript</span>
-                            <span>Node.js</span>
-                        </div>
-
-                    </article>
-
-
-                    <!-- Frameworks -->
-                    <article class="skill-card reveal">
-
-                        <span class="skill-number">03</span>
-
-                        <h3>Frameworks e Tecnologias</h3>
-
-                        <div class="tag-list">
-                            <span>React</span>
-                            <span>Node.js</span>
-                        </div>
-
-                    </article>
-
-
-                    <!-- Banco de Dados -->
-                    <article class="skill-card reveal">
-
-                        <span class="skill-number">04</span>
-
-                        <h3>Banco de Dados</h3>
-
-                        <div class="tag-list">
-                            <span>MySQL</span>
-                            <span>PostgreSQL</span>
-                        </div>
-
-                    </article>
-
-
-                    <!-- Ferramentas -->
-                    <article class="skill-card reveal">
-
-                        <span class="skill-number">05</span>
-
-                        <h3>Ferramentas</h3>
-
-                        <div class="tag-list">
-                            <span>Git</span>
-                            <span>GitHub</span>
-                            <span>VS Code</span>
-                            <span>Figma</span>
-                            <span>Canva</span>
-                        </div>
-
-                    </article>
-
-                </div>
-
-            </div>
-        </section>
-
-
-        <!-- ==================== PROJETOS ==================== -->
-        <section id="projects" class="section">
-            <div class="container">
-
-                <!-- Cabeçalho da seção -->
-                <div class="section-heading reveal">
-
-                    <span class="section-label">
-                        03 — Projetos
-                    </span>
-
-                    <h2>O que venho construindo</h2>
-
-                    <p>
-                        Projetos acadêmicos e experiências práticas que fazem
-                        parte da minha formação.
-                    </p>
-
-                </div>
-
-
-                <!-- Lista de projetos -->
-                <div class="projects-grid">
-
-
-                    <!-- Projeto 01 — Localiza Aê -->
-                    <article class="project-card featured reveal">
-
-                        <div class="project-index">
-                            01
-                        </div>
-
-                        <div class="project-content">
-
-                            <span class="project-type">
-                                TCC · SENAI
-                            </span>
-
-                            <h3>Localiza Aê</h3>
-
-                            <p>
-                                Localiza Aê é uma plataforma de achados e perdidos desenvolvida durante a formação
-                                técnica no SENAI. A solução facilita o cadastro, a organização e a busca por objetos
-                                encontrados, permitindo que usuários consultem itens por categorias e encontrem
-                                informações para recuperá-los. O projeto foi pensado para tornar o processo de achados e
-                                perdidos mais simples, claro e organizado, podendo ser utilizado por instituições,
-                                empresas e eventos.
-                            </p>
-
-                            <!-- Tecnologias do projeto -->
-                            <div class="tag-list">
-                                <span>React</span>
-                                <span>Node.js</span>
-                                <span>MySQL</span>
-                            </div>
-
-                            <span class="project-note">
-                                Projeto desenvolvido como trabalho de conclusão de curso.
-                            </span>
-
-                        </div>
-
-                    </article>
-
-
-                    <!-- Projeto 02 — Grand Prix -->
-                    <article class="project-card reveal">
-                        <span class="project-index">02</span>
-
-                        <div class="project-content">
-                            <span class="project-type">Grand Prix · SENAI · 3° Lugar</span>
-
-                            <h3>Nova Corrente</h3>
-
-                            <p>
-                                Solução desenvolvida em equipe durante o Grand Prix de Inovação do SENAI,
-                                voltada à gestão de estoque e previsibilidade de demanda.
-                            </p>
-
-                            <div class="tag-list">
-                                <span>HTML</span>
-                                <span>CSS</span>
-                                <span>JavaScript</span>
-                                <span>Tailwind CSS</span>
-                            </div>
-
-                            <a href="https://github.com/sahmlo/grand-prix-nova-corrente" target="_blank"
-                                rel="noopener noreferrer" class="project-link">
-                                <br>
-                                Ver no GitHub →
-                            </a>
-                        </div>
-                    </article>
-                    <!-- Projeto 03 — Interface de Barbearia -->
-
-                    <article class="project-card reveal">
-
-                        <span class="project-index">03</span>
-
-                        <div class="project-content">
-
-                            <span class="project-type">Interface Homem-Computador · SENAI</span>
-
-                            <h3>Interface de Barbearia</h3>
-
-                            <p>
-                                Projeto desenvolvido na disciplina de Interface Homem-Computador
-                                (IHC) durante o curso Técnico em Desenvolvimento de Sistemas do SENAI,
-                                com foco na organização das informações, identidade visual e apresentação
-                                dos serviços de uma barbearia.
-                            </p>
-
-                            <div class="tag-list">
-                                <span>HTML</span>
-                                <span>CSS</span>
-                            </div>
-
-                            <a href="https://github.com/sahmlo/interface-barbearia-gegeu" target="_blank"
-                                rel="noopener noreferrer" class="project-link">
-                                <br>
-                                Ver no GitHub →
-                            </a>
-
-                        </div>
-
-                    </article>
-
-                </div>
-
-            </div>
-        </section>
-
-
-        <!-- ==================== FORMAÇÃO ==================== -->
-        <section id="education" class="section section-alt">
-            <div class="container">
-
-                <!-- Cabeçalho da seção -->
-                <div class="section-heading reveal">
-
-                    <span class="section-label">
-                        04 — Formação
-                    </span>
-
-                    <h2>Minha formação</h2>
-
-                </div>
-
-
-                <!-- Linha do tempo da formação -->
-                <div class="timeline">
-
-
-                    <!-- UFBA -->
-                    <article class="timeline-item reveal">
-
-                        <span class="timeline-dot"></span>
-
-                        <div class="timeline-content">
-
-                            <span class="timeline-date">
-                                2026 — Presente
-                            </span>
-
-                            <h3>
-                                Bacharelado Interdisciplinar em Ciência e Tecnologia
-                            </h3>
-
-                            <p class="institution">
-                                Universidade Federal da Bahia — UFBA
-                            </p>
-
-                            <p>
-                                Formação interdisciplinar que amplia minha base
-                                em ciência, tecnologia e pensamento crítico.
-                            </p>
-
-                        </div>
-
-                    </article>
-
-
-                    <!-- SENAI -->
-                    <article class="timeline-item reveal">
-
-                        <span class="timeline-dot"></span>
-
-                        <div class="timeline-content">
-
-                            <span class="timeline-date">
-                                2025 — 2026
-                            </span>
-
-                            <h3>
-                                Técnico em Desenvolvimento de Sistemas
-                            </h3>
-
-                            <p class="institution">
-                                Serviço Nacional de Aprendizagem Industrial — SENAI
-                            </p>
-
-                            <p>
-                                Formação técnica com desenvolvimento de sistemas,
-                                programação, banco de dados, projetos e
-                                desenvolvimento web.
-                            </p>
-
-                        </div>
-
-                    </article>
-
-
-                </div>
-
-            </div>
-        </section>
-
-
-        <!-- ==================== EXPERIÊNCIA ==================== -->
-        <section id="experience" class="section">
-            <div class="container">
-
-                <!-- Cabeçalho da seção -->
-                <div class="section-heading reveal">
-
-                    <span class="section-label">
-                        05 — Experiência
-                    </span>
-
-                    <h2>Experiência profissional</h2>
-
-                </div>
-
-
-                <!-- Experiência atual -->
-                <div class="experience-card reveal">
-
-                    <div>
-
-                        <span class="timeline-date">
-                            Dezembro 2025 — Presente
-                        </span>
-
-                        <h3>
-                            Jovem Aprendiz · Serviços Administrativos
-                        </h3>
-
-                        <p class="institution">
-                            Construtora JF PRADO LTDA
-                        </p>
-
-                    </div>
-
-                    <p>
-                        Atuação no suporte administrativo e operacional do setor
-                        de compras, com organização de documentos e informações,
-                        atualização de planilhas, contratos e pedidos, cadastro
-                        em sistemas internos e acompanhamento de boletins
-                        de medição.
-                    </p>
-
-                </div>
-
-
-                <!-- Experiência anterior -->
-                <div class="experience-card reveal">
-
-                    <div>
-
-                        <span class="timeline-date">
-                            Setembro 2024 — Setembro 2025
-                        </span>
-
-                        <h3>
-                            Jovem Aprendiz · Serviços de Supermercado
-                        </h3>
-
-                        <p class="institution">
-                            Atakarejo
-                        </p>
-
-                    </div>
-
-                    <p>
-                        Atuação em ambiente dinâmico e de alto volume, com foco
-                        em eficiência operacional, atendimento ao público e
-                        organização do setor. Desenvolvimento de habilidades
-                        como trabalho em equipe, comunicação, organização e
-                        responsabilidade com as atividades diárias.
-                    </p>
-
-                </div>
-
-            </div>
-        </section>
-
-
-        <!-- ==================== CONTATO ==================== -->
-        <section id="contact" class="section contact-section section-alt">
-            <div class="container contact-grid">
-
-                <!-- Texto de contato -->
-                <div class="section-heading reveal">
-
-                    <span class="section-label">
-                        06 — Contato
-                    </span>
-
-                    <h2>Vamos conversar?</h2>
-
-                    <p>
-                        Estou aberta a oportunidades, projetos e conexões
-                        na área de tecnologia.
-                    </p>
-
-                </div>
-
-
-                <!-- Links de contato -->
-                <div class="contact-links reveal">
-
-
-                    <!-- GitHub -->
-                    <a href="https://github.com/sahmlo" target="_blank" rel="noopener noreferrer" class="contact-link">
-                        <span>GitHub</span>
-                        <strong>@sahmlo ↗</strong>
-                    </a>
-
-
-                    <!-- LinkedIn -->
-                    <a href="https://www.linkedin.com/in/sara-melo-s-de-jesus-b47b97367/" target="_blank"
-                        rel="noopener noreferrer" class="contact-link">
-                        <span>LinkedIn</span>
-                        <strong>Sara Melo S. de Jesus ↗</strong>
-                    </a>
-
-
-                    <!-- E-mail -->
-                    <a href="mailto:smsj318@gmail.com" class="contact-link">
-                        <span>E-mail</span>
-                        <strong>smsj318@gmail.com ↗</strong>
-                    </a>
-
-
-                </div>
-
-            </div>
-        </section>
-
-    </main>
-
-
-    <!-- ==================== RODAPÉ ==================== -->
-    <footer class="footer">
-        <div class="container footer-content">
-
-            <p>
-                © <span id="year"></span> Sara Melo S. de Jesus.
-            </p>
-
-            <p>
-                Feito com HTML, CSS e JavaScript.
-            </p>
-
+  <div class="scroll-progress" aria-hidden="true"></div>
+
+  <div class="background-shapes" aria-hidden="true">
+    <i class="blob blob-a" data-depth="30"></i>
+    <i class="blob blob-b" data-depth="-45"></i>
+    <i class="blob blob-c" data-depth="20"></i>
+    <span class="shape shape-star">✳</span>
+    <span class="shape shape-spark">✦</span>
+    <span class="shape shape-circle"></span>
+    <span class="shape shape-cross">✕</span>
+    <span class="shape shape-star-two">✳</span>
+  </div>
+
+  <header class="topbar">
+    <a href="#inicio" class="logo">sah<span>mlo</span></a>
+
+    <nav class="navigation" id="navigation">
+      <a href="#sobre">sobre mim</a>
+      <a href="#servicos">serviços</a>
+      <a href="#projetos">projetos</a>
+      <a href="#habilidades">habilidades</a>
+      <a href="#formacao">formação</a>
+      <a href="#contato">contato</a>
+    </nav>
+
+    <div class="top-actions">
+      <button id="theme-toggle" class="icon-button" aria-label="Alternar tema">☼</button>
+      <button id="menu-toggle" class="icon-button menu-toggle" aria-label="Abrir menu" aria-expanded="false"
+        aria-controls="navigation">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero section-wrap" id="inicio">
+
+      <div class="hero-content">
+        <div class="hero-text">
+          <p class="eyebrow"><span class="pulse"></span> DEV WEB • CRIATIVIDADE • TECNOLOGIA</p>
+          <h1>Transformando<br>ideias em <span class="outlined">experiências</span><br><span
+              class="purple-text">digitais!</span></h1>
+          <p class="hero-description">
+            Oi! Eu sou uma pessoa desenvolvedora que gosta de criar,
+            experimentar e transformar problemas em soluções digitais.
+          </p>
+
+          <div class="hero-buttons">
+            <a href="#projetos" class="button button-purple">Explorar projetos <span></span></a>
+            <a href="#contato" class="button button-outline">Quero um site!</a>
+          </div>
+
+          <div class="hero-tags">
+            <span>Salvador, BA</span>
+            <span>Desenvolvimento web</span>
+            <span>Sempre aprendendo</span>
+          </div>
         </div>
-    </footer>
 
+        <div class="hero-visual">
+          <div class="visual-ring ring-one"></div>
+          <div class="visual-ring ring-two"></div>
+          <div class="hero-card">
+            <div class="card-window">
+              <span></span><span></span><span></span>
 
-    <!-- ==================== JAVASCRIPT ==================== -->
-    <script src="js/script.js"></script>
+            </div>
+            <div class="avatar-art">
+              <div class="avatar-sun">☀</div>
+              <img class="character" src="image/meu-personagem.webp"
+                alt="Meu personagem de Minecraft com máscara de gato">
+              <div class="avatar-cat" aria-hidden="true">
+                <span class="cat-ear left"></span>
+                <span class="cat-ear right"></span>
+                <div class="cat-face">
+                  <i class="cat-eye eye-left"></i>
+                  <i class="cat-eye eye-right"></i>
+                  <i class="cat-mouth">⌣</i>
+                </div>
+              </div>
+              <span class="avatar-star star-a">✦</span>
+              <span class="avatar-star star-b">✳</span>
+              <span class="avatar-star star-c">✧</span>
+            </div>
+            <div class="card-caption">
+              <span>PORTFÓLIO PESSOAL</span>
+              <strong>Máquina de ideias & códigos.</strong>
+            </div>
+          </div>
+          <div class="floating-label label-one">modo criativo LIGADO ✹</div>
+        </div>
+      </div>
+    </section>
 
+    <div class="marquee" aria-label="Criatividade, tecnologia e desenvolvimento">
+      <div class="marquee-track">
+        <span>CRIATIVIDADE</span><span>DESENVOLVIMENTO WEB</span>
+        <span>IDEIAS EM MOVIMENTO</span><span>TECNOLOGIA</span>
+        <span>CRIATIVIDADE</span><span>DESENVOLVIMENTO WEB</span>
+        <span>IDEIAS EM MOVIMENTO</span><span>TECNOLOGIA</span>
+      </div>
+    </div>
+
+    <!-- SOBRE -->
+    <section class="section-wrap about-section" id="sobre">
+      <div class="section-title">
+        <span class="section-number">SOBRE MIM</span>
+        <h2>Prazer, sou <span class="purple-text">Sara!</span></h2>
+        <span class="title-decoration">✳</span>
+      </div>
+
+      <div class="about-grid">
+        <div class="about-main sticker-panel">
+          <span class="tape"></span>
+          <span class="handwritten">um pouco sobre mim...</span>
+          <p>
+            Sou da área de Desenvolvimento de Sistemas, formada pelo SENAI,
+            e estudante do Bacharelado Interdisciplinar em Ciência e Tecnologia
+            na Universidade Federal da Bahia (UFBA).
+          </p>
+          <p>
+            Gosto de desenvolver interfaces, explorar ideias e construir
+            soluções que façam sentido para quem vai utilizar. Tenho interesse
+            em desenvolvimento web e também em aprender cada vez mais sobre
+            back-end e tecnologia.
+          </p>
+          <p>
+            Acredito que um bom projeto começa entendendo as pessoas e o
+            problema que precisa ser resolvido.
+          </p>
+          <div class="signature">sahmlo </div>
+        </div>
+
+        <div class="about-side">
+          <div class="mini-card card-lilac">
+            <small>FORMAÇÃO TÉCNICA</small>
+            <strong>Desenvolvimento de Sistemas</strong>
+            <span>SENAI • concluído</span>
+          </div>
+          <div class="mini-card card-yellow">
+            <small>NA UNIVERSIDADE</small>
+            <strong>Ciência e Tecnologia</strong>
+            <span>UFBA • em andamento</span>
+          </div>
+          <div class="mini-card card-white">
+            <small>MEU JEITO DE TRABALHAR</small>
+            <strong>Curiosidade + organização + criatividade</strong>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SERVIÇOS -->
+    <section class="section-wrap services-section" id="servicos">
+      <div class="section-title">
+        <span class="section-number">SERVIÇOS</span>
+        <h2>Vamos criar algo <span class="yellow-text">incrível?</span></h2>
+        <p class="section-intro">Seu negócio também merece um espaço bonito, funcional e com a sua identidade na
+          internet.</p>
+      </div>
+
+      <div class="services-grid">
+        <article class="service-card service-one">
+          <div class="service-icon">▣</div>
+          <span class="service-count">01</span>
+          <h3>Sites institucionais</h3>
+          <p>Apresente sua empresa, seu trabalho, seus serviços e suas formas de contato em um site profissional.</p>
+          <div class="service-bottom"><span>Presença digital</span></div>
+        </article>
+
+        <article class="service-card service-two">
+          <div class="service-icon">✦</div>
+          <span class="service-count">02</span>
+          <h3>Landing pages</h3>
+          <p>Páginas especiais para divulgar produtos, serviços, campanhas e facilitar o contato com clientes.</p>
+          <div class="service-bottom"><span>Divulgação e conversão</span></div>
+        </article>
+
+        <article class="service-card service-three">
+          <div class="service-icon">⚙</div>
+          <span class="service-count">03</span>
+          <h3>Manutenção e melhorias</h3>
+          <p>Atualizações, correções e melhorias visuais para sites que já existem e precisam de atenção.</p>
+          <div class="service-bottom"><span>Cuidado com seu site</span></div>
+        </article>
+      </div>
+
+      <div class="service-callout">
+        <span class="callout-star">✳</span>
+        <div><strong>Tem outra ideia em mente?</strong>
+          <p>Me conte o que você precisa. Podemos conversar sobre a melhor solução.</p>
+        </div>
+        <a href="#contato" class="button button-dark">Vamos conversar!</a>
+      </div>
+    </section>
+
+    <!-- PROJETOS -->
+    <section class="section-wrap projects-section" id="projetos">
+      <div class="section-title">
+        <span class="section-number">MEU BAÚ DE PROJETOS</span>
+        <h2>Coisas que já <span class="yellow-text">saíram do papel.</span></h2>
+      </div>
+
+      <div class="projects-grid">
+        <article class="project-card project-main">
+          <div class="project-cover cover-localiza">
+            <span class="cover-label">TCC • SENAI</span>
+            <div class="cover-art">LOCALIZA<br><strong>AÊ!</strong></div>
+            <span class="cover-subtitle">ACHADOS & PERDIDOS</span>
+            <span class="cover-sticker">PROJETO<br>REAL</span>
+          </div>
+          <div class="project-info">
+            <span class="project-type">01 / SISTEMA WEB</span>
+            <h3>Localiza Aê</h3>
+            <p>Uma plataforma para organizar o processo de achados e perdidos, facilitando o cadastro, a busca e a
+              recuperação de objetos.</p>
+            <div class="skill-list"><span>React</span><span>Node.js</span><span>PostgreSQL</span></div>
+            <a href="https://github.com/v21sobral/localizaae" target="_blank" rel="noopener noreferrer"
+              class="project-link">Conhecer
+              projeto </a>
+            <br>
+            <a href="https://localizaae.vercel.app/" target="_blank" rel="noopener noreferrer"
+              class="project-link">Acesse o site </a>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div class="project-cover cover-grandprix">
+            <span class="cover-label">GRAND PRIX</span>
+            <div class="cover-art">NOVA<br><strong>CORRENTE</strong></div>
+            <span class="cover-subtitle">INOVAÇÃO & TECNOLOGIA</span>
+            <span class="cover-sticker">3º LUGAR ★</span>
+          </div>
+          <div class="project-info">
+            <span class="project-type">02 / PROTÓTIPO</span>
+            <h3>Nova Corrente</h3>
+            <p>Protótipo desenvolvido em equipe para apoiar a previsibilidade de demanda. Atuação no desenvolvimento da
+              interface.</p>
+            <div class="skill-list"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+            <a href="https://github.com/sahmlo/grand-prix-nova-corrente" target="_blank" rel="noopener noreferrer"
+              class="project-link">Ver no
+              GitHub </a>
+            <br>
+            <a href="https://sahmlo.github.io/grand-prix-nova-corrente/" target="_blank" rel="noopener noreferrer"
+              class="project-link">Acesse o site </a>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div class="project-cover cover-web">
+            <span class="cover-label">INTERFACE WEB</span>
+            <div class="cover-art">WEB<br><strong>DESIGN!</strong></div>
+            <span class="cover-subtitle">ESTRUTURA • ESTILO • EXPERIÊNCIA</span>
+            <span class="cover-sticker">LET'S BUILD</span>
+          </div>
+          <div class="project-info">
+            <span class="project-type">03 / DESENVOLVIMENTO</span>
+            <h3>Interfaces web</h3>
+            <p>Experimentos e projetos de interface para praticar organização visual, responsividade e desenvolvimento
+              front-end.</p>
+            <div class="skill-list"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+            <a href="https://github.com/sahmlo/interface-barbearia-gegeu" target="_blank" rel="noopener noreferrer"
+              class="project-link">Explorar
+              GitHub </a>
+            <br>
+            <a href="https://interface-barbearia-gegeu.vercel.app/" target="_blank" rel="noopener noreferrer"
+              class="project-link">Acesse o site </a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- HABILIDADES -->
+    <section class="section-wrap skills-section" id="habilidades">
+      <div class="section-title">
+        <span class="section-number">MINHA CAIXA DE FERRAMENTAS</span>
+        <h2>Um pouco do que <span class="purple-text">sei fazer.</span></h2>
+      </div>
+
+      <div class="skills-layout">
+        <div class="skills-note">
+          <span class="big-spark">✳</span>
+          <h3>Aprender faz parte do processo.</h3>
+          <p>Essas são algumas das tecnologias e ferramentas com as quais tenho contato nos estudos e projetos.</p>
+          <span class="note-bottom">TRABALHO EM PROGRESSO...</span>
+        </div>
+
+        <div class="skills-board">
+          <div class="skill-category">
+            <h3>FRONT-END <span>01</span></h3>
+            <div class="skill-list"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>React</span></div>
+          </div>
+          <div class="skill-category">
+            <h3>BACK-END <span>02</span></h3>
+            <div class="skill-list"><span>Node.js</span><span>Python</span></div>
+          </div>
+          <div class="skill-category">
+            <h3>DADOS <span>03</span></h3>
+            <div class="skill-list"><span>PostgreSQL</span><span>MySQL</span></div>
+          </div>
+          <div class="skill-category">
+            <h3>FERRAMENTAS <span>04</span></h3>
+            <div class="skill-list"><span>Git</span><span>GitHub</span><span>VS Code</span><span>Figma</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FORMAÇÃO -->
+    <section class="section-wrap education-section" id="formacao">
+      <div class="section-title">
+        <span class="section-number">JORNADA DE APRENDIZADO</span>
+        <h2>Construindo minha <span class="purple-text">trajetória.</span></h2>
+      </div>
+      <div class="timeline">
+        <article class="timeline-item">
+          <div class="timeline-pin">★</div>
+          <span>2026 — PRESENTE</span>
+          <h3>Bacharelado Interdisciplinar em Ciência e Tecnologia</h3>
+          <p>Universidade Federal da Bahia — UFBA</p>
+          <small>Graduação em andamento</small>
+        </article>
+        <article class="timeline-item">
+          <div class="timeline-pin">★</div>
+          <span>2025 — 2026</span>
+          <h3>Técnico em Desenvolvimento de Sistemas</h3>
+          <p>SENAI</p>
+          <small>Formação técnica concluída</small>
+        </article>
+      </div>
+    </section>
+
+    <!-- CONTATO -->
+    <section class="section-wrap contact-section" id="contato">
+      <div class="contact-decoration">✳</div>
+      <span class="section-number">CONTATO</span>
+      <h2>Seu próximo projeto<br>pode começar <span>com uma conversa!</span></h2>
+      <p>Tem uma ideia, precisa de um site ou quer melhorar sua presença digital? Me chama!</p>
+      <ul class="channels">
+        <li><a class="channel" href="https://www.instagram.com/s4hscript/" target="_blank"
+            rel="noopener noreferrer"><strong>Instagram</strong></a></li>
+        <li><a class="channel" href="https://github.com/sahmlo" target="_blank"
+            rel="noopener noreferrer"><strong>GitHub</strong></a></li>
+        <li><a class="channel" href="https://www.linkedin.com/in/sara-melo-s-de-jesus-b47b97367/" target="_blank"
+            rel="noopener noreferrer"><strong>LinkedIn</strong></a></li>
+        <li><a class="channel" href="mailto:smsj318@gmail.com"><strong>E-mail</strong></a></li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <a href="#inicio" class="logo">sah<span>mlo</span></a>
+    <p>Feito com código, café, músicas e criatividade.</p>
+    <span>© <span id="year"></span></span>
+  </footer>
+
+  <button class="back-top" id="back-top" aria-label="Voltar ao topo">↑</button>
+  <script src="js/script.js"></script>
 </body>
 
 </html>

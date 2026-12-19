@@ -1,98 +1,131 @@
+const body = document.body;
 
-// Alterna entre modo claro e escuro
+// MODO CLARO E ESCURO
 const themeToggle = document.getElementById("theme-toggle");
-const themeIcon = document.getElementById("theme-icon");
 
-const savedTheme = localStorage.getItem("theme");
+const savedTheme = localStorage.getItem("portfolio-theme");
 
 if (savedTheme === "light") {
-    document.body.classList.add("light-theme");
+  body.classList.add("light-theme");
 }
 
-const updateThemeButton = () => {
-    const isLight = document.body.classList.contains("light-theme");
+function updateThemeIcon() {
+  themeToggle.textContent = body.classList.contains("light-theme") ? "☾" : "☼";
+}
 
-    themeIcon.textContent = isLight ? "🌙" : "☀️";
-    themeToggle.setAttribute(
-        "aria-label",
-        isLight ? "Ativar modo escuro" : "Ativar modo claro"
-    );
-    themeToggle.setAttribute(
-        "title",
-        isLight ? "Modo escuro" : "Modo claro"
-    );
-};
+updateThemeIcon();
 
 themeToggle.addEventListener("click", () => {
-    const isLight = document.body.classList.toggle("light-theme");
+  body.classList.toggle("light-theme");
 
-    localStorage.setItem("theme", isLight ? "light" : "dark");
-    updateThemeButton();
+  const currentTheme = body.classList.contains("light-theme") ? "light" : "dark";
+
+  localStorage.setItem("portfolio-theme", currentTheme);
+  updateThemeIcon();
 });
 
-updateThemeButton();
+// MENU MOBILE
+const menuToggle = document.getElementById("menu-toggle");
+const navigation = document.getElementById("navigation");
 
-// Menu mobile
-const navToggle = document.getElementById("nav-toggle");
-const navMenu = document.getElementById("nav-menu");
+menuToggle.addEventListener("click", () => {
+  navigation.classList.toggle("open");
 
-navToggle.addEventListener("click", () => {
-    const isOpen = navMenu.classList.toggle("show");
-    navToggle.setAttribute("aria-expanded", isOpen);
+  menuToggle.textContent = navigation.classList.contains("open") ? "✕" : "☰";
+  menuToggle.setAttribute("aria-expanded", navigation.classList.contains("open"));
 });
 
-// Fecha o menu depois de escolher uma seção
-document.querySelectorAll(".nav-menu a").forEach((link) => {
-    link.addEventListener("click", () => {
-        navMenu.classList.remove("show");
-        navToggle.setAttribute("aria-expanded", "false");
-    });
+navigation.querySelectorAll("a").forEach((link) => {
+  link.addEventListener("click", () => {
+    navigation.classList.remove("open");
+    menuToggle.textContent = "☰";
+    menuToggle.setAttribute("aria-expanded", "false");
+  });
 });
 
-// Destaca a seção atual no menu
-const sections = document.querySelectorAll("main section[id]");
-const navLinks = document.querySelectorAll(".nav-menu a");
-
-const updateActiveLink = () => {
-    const scrollPosition = window.scrollY + 140;
-    let currentSection = "";
-
-    sections.forEach((section) => {
-        if (
-            scrollPosition >= section.offsetTop &&
-            scrollPosition < section.offsetTop + section.offsetHeight
-        ) {
-            currentSection = section.id;
-        }
-    });
-
-    navLinks.forEach((link) => {
-        link.classList.toggle(
-            "active",
-            link.getAttribute("href") === `#${currentSection}`
-        );
-    });
-};
-
-window.addEventListener("scroll", updateActiveLink);
-updateActiveLink();
-
-// Anima elementos conforme entram na tela
-const revealElements = document.querySelectorAll(".reveal");
-
-const revealObserver = new IntersectionObserver(
-    (entries) => {
-        entries.forEach((entry) => {
-            if (entry.isIntersecting) {
-                entry.target.classList.add("visible");
-                revealObserver.unobserve(entry.target);
-            }
-        });
-    },
-    { threshold: 0.12 }
+// ANIMAÇÃO DE ENTRADA DAS SEÇÕES
+const animatedElements = document.querySelectorAll(
+  ".section-title, .about-main, .mini-card, .service-card, .skills-note, .skill-category, .project-card, .timeline-item"
 );
 
-revealElements.forEach((element) => revealObserver.observe(element));
+animatedElements.forEach((element) => {
+  element.classList.add("reveal");
+});
 
-// Atualiza o ano do rodapé
+const observer = new IntersectionObserver((entries) => {
+  entries.forEach((entry) => {
+    if (entry.isIntersecting) {
+      entry.target.classList.add("show");
+      observer.unobserve(entry.target);
+    }
+  });
+}, {
+  threshold: 0.12
+});
+
+animatedElements.forEach((element) => observer.observe(element));
+
+// BOTÃO VOLTAR AO TOPO
+const backTop = document.getElementById("back-top");
+
+window.addEventListener("scroll", () => {
+  if (window.scrollY > 450) {
+    backTop.classList.add("visible");
+  } else {
+    backTop.classList.remove("visible");
+  }
+});
+
+backTop.addEventListener("click", () => {
+  window.scrollTo({
+    top: 0,
+    behavior: "smooth"
+  });
+});
+
 document.getElementById("year").textContent = new Date().getFullYear();
+
+const character = document.querySelector(".character");
+const showCharacter = () => character.parentElement.classList.add("has-character");
+if (character.complete && character.naturalWidth) showCharacter();
+else character.addEventListener("load", showCharacter);
+character.addEventListener("error", () => character.remove());
+
+const progress = document.querySelector(".scroll-progress");
+window.addEventListener("scroll", () => {
+  const total = document.documentElement.scrollHeight - innerHeight;
+  progress.style.transform = `scaleX(${total > 0 ? scrollY / total : 0})`;
+}, { passive: true });
+
+// INTERAÇÕES COM O MOUSE 
+const allowMotion = matchMedia("(prefers-reduced-motion: no-preference) and (pointer: fine)").matches;
+
+if (allowMotion) {
+  const blobs = document.querySelectorAll(".blob");
+  const visual = document.querySelector(".hero-visual");
+  let frame;
+
+  window.addEventListener("pointermove", ({ clientX, clientY }) => {
+    cancelAnimationFrame(frame);
+    frame = requestAnimationFrame(() => {
+      const x = clientX / innerWidth - 0.5;
+      const y = clientY / innerHeight - 0.5;
+      blobs.forEach((blob) => {
+        const depth = Number(blob.dataset.depth);
+        blob.style.translate = `${x * depth}px ${y * depth}px`;
+      });
+      visual.style.transform = `perspective(900px) rotateY(${x * 10}deg) rotateX(${y * -8}deg)`;
+      visual.style.setProperty("--eye-x", `${x * 10}px`);
+      visual.style.setProperty("--eye-y", `${y * 8}px`);
+    });
+  });
+
+  // Brilho que acompanha o cursor em botões e projetos
+  document.querySelectorAll(".button, .project-card").forEach((element) => {
+    element.addEventListener("pointermove", (event) => {
+      const box = element.getBoundingClientRect();
+      element.style.setProperty("--x", `${event.clientX - box.left}px`);
+      element.style.setProperty("--y", `${event.clientY - box.top}px`);
+    });
+  });
+}
