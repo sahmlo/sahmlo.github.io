@@ -36,9 +36,9 @@ Sistema web desenvolvido como projeto de conclusão do curso técnico em Desenvo
 
 Proposta: organizar o processo de achados e perdidos, facilitando o registro, a localização e a recuperação de objetos.
 
-### 2. Nova Corrente — Nexus 5
+### 2. Nexus 5
 
-Projeto desenvolvido em equipe durante o Grand Prix de Inovação do SENAI 2025, com foco na previsibilidade de demanda.
+Projeto desenvolvido em equipe durante o Grand Prix de Inovação do SENAI 2025, com foco na previsibilidade de demanda para Empresa Nova Corrente.
 
 🏆 **3º lugar na competição.**
 
